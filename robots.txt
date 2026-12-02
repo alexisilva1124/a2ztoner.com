@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.a2ztoner.com/sitemap.xml
+Sitemap: https://a2ztoner.com/sitemap.xml
